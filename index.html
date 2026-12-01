@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  PROJETO FINAL — Criação de Páginas Web (Desafio Web Real)
+  Landing page: Thaine Nails (manicure)
+  ------------------------------------------------------------
+  Eixo temático ...... 1. Comércio e Empreendedorismo
+  Necessidade ........ Uma manicure autônoma precisa de presença
+                       digital para ser encontrada e receber
+                       agendamentos sem depender só de indicação.
+  Público-alvo ....... Mulheres de 18 a 55 anos da região que
+                       buscam unhas bem feitas, com atendimento
+                       próximo e agendamento prático pelo celular.
+  Objetivo ........... Gerar agendamentos pelo WhatsApp.
+  ============================================================
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thaine Nails | Manicure, esmaltação em gel e nail art</title>
+  <meta name="description" content="Manicure com carinho: esmaltação tradicional, em gel, nail art e cuidado das cutículas. Atendimento com hora marcada. Agende pelo WhatsApp.">
+  <meta name="theme-color" content="#8e2f5a">
+  <meta property="og:title" content="Thaine Nails | Unhas feitas com carinho">
+  <meta property="og:description" content="Esmaltação, gel e nail art com atendimento personalizado. Agende pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{if(localStorage.getItem("thaine-theme")==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}</script>
+</head>
+
+<!-- Configure aqui o WhatsApp (DDI+DDD+número, só dígitos) e o Instagram (sem @) -->
+<body data-whatsapp="5511930132366" data-instagram="thainesilvas2">
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Thaine Nails - início">
+        <img src="assets/logo.svg" alt="" width="44" height="44">
+        <span class="brand-text"><strong>Thaine</strong><small>nails</small></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#topo">Home</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm js-wa" href="#agendar">Agendar</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-hero>Manicure com carinho</p>
+          <h1 id="hero-titulo" data-hero>Unhas feitas com carinho, <em>do seu jeito.</em></h1>
+          <p class="lead" data-hero>Esmaltação, gel e nail art com atendimento personalizado e hora marcada. Agende pelo WhatsApp em menos de um minuto.</p>
+          <div class="hero-cta" data-hero>
+            <a class="btn btn-primary btn-lg js-wa" href="#agendar">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.300 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.500-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.4.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.700-.1 1.300z"/></svg>
+              Agendar pelo WhatsApp
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#galeria">Ver trabalhos</a>
+          </div>
+          <ul class="chips" data-hero aria-label="Diferenciais">
+            <li>Hora marcada</li>
+            <li>Materiais higienizados</li>
+            <li>Atendimento personalizado</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" data-hero-art>
+          <div class="hero-card" aria-hidden="true"></div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" class="hand" role="img" aria-label="Ilustração de uma mão com unhas esmaltadas">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d3c2"/><stop offset="1" stop-color="#eab9a3"/></linearGradient>
+    <linearGradient id="n1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9457a"/><stop offset="1" stop-color="#8e2f5a"/></linearGradient>
+    <linearGradient id="n2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3c0cf"/><stop offset="1" stop-color="#e9a3b8"/></linearGradient>
+    <linearGradient id="n3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8c9a0"/><stop offset="1" stop-color="#c8995a"/></linearGradient>
+    <linearGradient id="n4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b44a74"/><stop offset="1" stop-color="#3d1f33"/></linearGradient>
+  </defs>
+  <g fill="url(#skin)">
+    <g transform="rotate(-38 108 360)"><rect x="76" y="215" width="50" height="190" rx="25"/></g>
+    <rect x="125" y="130" width="50" height="230" rx="25"/>
+    <rect x="180" y="100" width="50" height="260" rx="25"/>
+    <rect x="235" y="125" width="50" height="235" rx="25"/>
+    <rect x="290" y="175" width="46" height="185" rx="23"/>
+    <rect x="110" y="270" width="240" height="190" rx="60"/>
+  </g>
+  <g class="hand-nails">
+    <g class="hn" transform="rotate(-38 108 360)"><path d="M84 258v-22c0-13 7-22 17-22s17 9 17 22v22c0 3-3 5-6 5H90c-3 0-6-2-6-5z" fill="url(#n3)"/><path d="M91 232c.8-6 4-10 8-11" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"/></g>
+    <g class="hn"><path d="M133 182v-26c0-14 7-24 17-24s17 10 17 24v26c0 3-3 5-6 5h-22c-3 0-6-2-6-5z" fill="url(#n1)"/><path d="M141 156c.8-7 4-11 9-12" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"/></g>
+    <g class="hn"><path d="M188 152v-26c0-14 7-24 17-24s17 10 17 24v26c0 3-3 5-6 5h-22c-3 0-6-2-6-5z" fill="url(#n2)"/><path d="M196 126c.8-7 4-11 9-12" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8"/></g>
+    <g class="hn"><path d="M243 177v-26c0-14 7-24 17-24s17 10 17 24v26c0 3-3 5-6 5h-22c-3 0-6-2-6-5z" fill="url(#n4)"/><path d="M251 151c.8-7 4-11 9-12" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".6"/></g>
+    <g class="hn"><path d="M297 222v-22c0-12 6-21 16-21s16 9 16 21v22c0 3-3 5-6 5h-20c-3 0-6-2-6-5z" fill="url(#n1)"/><path d="M304 200c.8-6 3.500-10 8-11" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"/></g>
+  </g>
+</svg>
+
+          <span class="sparkle s1" aria-hidden="true">✦</span>
+          <span class="sparkle s2" aria-hidden="true">✦</span>
+          <span class="sparkle s3" aria-hidden="true">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section class="section" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Serviços</p>
+          <h2 id="servicos-titulo">Cuidado completo para suas mãos e pés</h2>
+          <p>Cada atendimento é pensado para o seu estilo e para a saúde das suas unhas.</p>
+        </header>
+
+        <ul class="cards" data-stagger>
+          <li class="card service">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 3h6v4H9zM7 7h10v3a5 5 0 0 1-1.500 3.600L15 21H9l-.5-7.400A5 5 0 0 1 7 10z" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Manicure tradicional</h3>
+            <p>Corte, lixa, cuidado das cutículas e esmaltação com acabamento impecável.</p>
+          </li>
+          <li class="card service">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l1.800 4.700L18.500 9.500l-4.700 1.800L12 16l-1.800-4.700L5.500 9.500l4.700-1.800zM19 15l.9 2.100L22 18l-2.100.9L19 21l-.9-2.100L16 18l2.100-.9z" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Esmaltação em gel</h3>
+            <p>Brilho intenso e cor por mais tempo, com secagem rápida na cabine.</p>
+          </li>
+          <li class="card service">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.400-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 11c0 5.600-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Nail art</h3>
+            <p>Francesinha, florais, glitter e decorações personalizadas com a sua referência.</p>
+          </li>
+          <li class="card service">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3c3 4 5 6.500 5 9.500a5 5 0 0 1-10 0C7 9.500 9 7 12 3z" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Spa das mãos</h3>
+            <p>Esfoliação e hidratação para deixar a pele macia e as unhas fortalecidas.</p>
+          </li>
+          <li class="card service">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 20c-1.500-3-2-6-1-9s3-5 6-5c2.500 0 4 1.500 4 4 0 4-3 6-4 10z" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Pedicure</h3>
+            <p>Cuidado completo dos pés com esmaltação tradicional ou em gel.</p>
+          </li>
+          <li class="card service card-cta">
+            <h3>Não achou o que procura?</h3>
+            <p>Conte sua ideia e a gente combina o melhor serviço para você.</p>
+            <a class="btn btn-light btn-sm js-wa" href="#agendar">Falar no WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== GALERIA ===================== -->
+    <section class="section section-tint" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Galeria de estilos</p>
+          <h2 id="galeria-titulo">Inspire-se e escolha o seu</h2>
+          <p>Algumas das opções mais pedidas. Filtre por estilo e leve sua favorita para o atendimento.</p>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filtrar estilos" data-reveal>
+          <button type="button" class="filter is-active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="filter" data-filter="classico" aria-pressed="false">Clássicos</button>
+          <button type="button" class="filter" data-filter="tendencia" aria-pressed="false">Tendências</button>
+          <button type="button" class="filter" data-filter="artistico" aria-pressed="false">Nail art</button>
+        </div>
+
+        <ul class="gallery" id="galeria-lista">
+          <li class="style-card" data-cat="classico">
+            <div class="nails" aria-hidden="true"><i class="nail n-vermelho"></i><i class="nail n-vermelho"></i><i class="nail n-vermelho"></i><i class="nail n-vermelho"></i><i class="nail n-vermelho"></i></div>
+            <h3>Vermelho clássico</h3><p>Elegância atemporal.</p>
+          </li>
+          <li class="style-card" data-cat="classico">
+            <div class="nails" aria-hidden="true"><i class="nail n-frances"></i><i class="nail n-frances"></i><i class="nail n-frances"></i><i class="nail n-frances"></i><i class="nail n-frances"></i></div>
+            <h3>Francesinha</h3><p>Delicada e combina com tudo.</p>
+          </li>
+          <li class="style-card" data-cat="tendencia">
+            <div class="nails" aria-hidden="true"><i class="nail n-nude"></i><i class="nail n-nude"></i><i class="nail n-nude"></i><i class="nail n-nude"></i><i class="nail n-nude"></i></div>
+            <h3>Nude glow</h3><p>Natural, leve e sofisticado.</p>
+          </li>
+          <li class="style-card" data-cat="tendencia">
+            <div class="nails" aria-hidden="true"><i class="nail n-cromado"></i><i class="nail n-cromado"></i><i class="nail n-cromado"></i><i class="nail n-cromado"></i><i class="nail n-cromado"></i></div>
+            <h3>Efeito cromado</h3><p>Brilho de espelho.</p>
+          </li>
+          <li class="style-card" data-cat="artistico">
+            <div class="nails" aria-hidden="true"><i class="nail n-glitter"></i><i class="nail n-glitter"></i><i class="nail n-glitter"></i><i class="nail n-glitter"></i><i class="nail n-glitter"></i></div>
+            <h3>Glitter rosé</h3><p>Para brilhar em qualquer ocasião.</p>
+          </li>
+          <li class="style-card" data-cat="artistico">
+            <div class="nails" aria-hidden="true"><i class="nail n-floral"></i><i class="nail n-floral"></i><i class="nail n-floral"></i><i class="nail n-floral"></i><i class="nail n-floral"></i></div>
+            <h3>Florzinhas</h3><p>Nail art delicada e feita à mão.</p>
+          </li>
+        </ul>
+        <p class="note">Ilustrações de referência dos estilos. Peça no atendimento o estilo que mais combina com você.</p>
+      </div>
+    </section>
+
+    <!-- ===================== COMO FUNCIONA ===================== -->
+    <section class="section" id="como-funciona" aria-labelledby="como-titulo">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Passo a passo</p>
+          <h2 id="como-titulo">Agendar é simples</h2>
+          <p>Em poucos passos você garante o seu horário.</p>
+        </header>
+
+        <ol class="steps" data-stagger>
+          <li class="step"><span class="step-num" aria-hidden="true">1</span><h3>Chame no WhatsApp</h3><p>Preencha o formulário ou toque no botão e envie sua mensagem.</p></li>
+          <li class="step"><span class="step-num" aria-hidden="true">2</span><h3>Escolha o estilo</h3><p>Conte o serviço desejado ou envie uma foto de referência.</p></li>
+          <li class="step"><span class="step-num" aria-hidden="true">3</span><h3>Combine o horário</h3><p>Confirmamos o dia e a hora que ficam melhores para você.</p></li>
+          <li class="step"><span class="step-num" aria-hidden="true">4</span><h3>Saia encantada</h3><p>Relaxe durante o atendimento e vá embora com as unhas dos sonhos.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="section section-dark" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container about">
+        <div class="about-art" data-reveal aria-hidden="true">
+          <svg viewBox="0 0 220 300" class="bottle">
+            <defs>
+              <linearGradient id="bt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9457a"/><stop offset="1" stop-color="#6e2147"/></linearGradient>
+            </defs>
+            <rect x="92" y="10" width="36" height="110" rx="10" fill="#e0b97c"/>
+            <rect x="92" y="10" width="36" height="14" rx="7" fill="#c8995a"/>
+            <rect x="40" y="110" width="140" height="170" rx="36" fill="url(#bt)"/>
+            <path d="M62 140c0-8 6-14 14-14" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".55"/>
+            <path d="M110 200l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#f8e6c8"/>
+          </svg>
+        </div>
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow eyebrow-light">Sobre</p>
+          <h2 id="sobre-titulo">Oi, eu sou a Thaine</h2>
+          <p>Faço da manicure um momento de cuidado e carinho. Cada atendimento é feito com calma, atenção aos detalhes e respeito ao seu gosto, para você se sentir bem e sair com as unhas do jeitinho que imaginou.</p>
+          <ul class="checks">
+            <li>Atendimento individual e com hora marcada</li>
+            <li>Materiais higienizados a cada cliente</li>
+            <li>Conversa antes para entender o que você quer</li>
+            <li>Atenção à saúde das suas unhas</li>
+          </ul>
+          <a class="btn btn-light js-wa" href="#agendar">Quero agendar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DÚVIDAS ===================== -->
+    <section class="section" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="container narrow">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2 id="duvidas-titulo">Ficou com alguma dúvida?</h2>
+        </header>
+        <div class="faq" data-stagger>
+          <details>
+            <summary>Como faço para agendar?</summary>
+            <p>É só preencher o formulário abaixo ou tocar em qualquer botão de WhatsApp. Vamos conversar e combinar o melhor dia e horário.</p>
+          </details>
+          <details>
+            <summary>Posso levar uma foto de referência?</summary>
+            <p>Pode e deve! Envie a foto pelo WhatsApp antes do atendimento para planejarmos o resultado.</p>
+          </details>
+          <details>
+            <summary>Quanto tempo dura o atendimento?</summary>
+            <p>Depende do serviço escolhido. Uma esmaltação simples é mais rápida; nail art leva um pouco mais. Combinamos o tempo previsto no agendamento.</p>
+          </details>
+          <details>
+            <summary>E a higiene dos materiais?</summary>
+            <p>Os alicates e instrumentos são higienizados a cada atendimento para a sua segurança.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AGENDAMENTO / CONTATO ===================== -->
+    <section class="section section-cta" id="agendar" aria-labelledby="agendar-titulo">
+      <div class="container booking">
+        <div class="booking-copy" data-reveal>
+          <p class="eyebrow eyebrow-light">Agendamento</p>
+          <h2 id="agendar-titulo">Pronta para unhas lindas?</h2>
+          <p>Preencha os campos e enviaremos sua mensagem direto no WhatsApp, já com tudo certinho.</p>
+          <ul class="contact-list">
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg> Atendimento com hora marcada</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.400l3.700 2.200-.8 1.300L11 13V7z"/></svg> Segunda a sábado (combinado pelo WhatsApp)</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.500A4.500 4.500 0 1 0 12 16.500 4.500 4.500 0 0 0 12 7.500zm0 2A2.500 2.500 0 1 1 12 14.500 2.500 2.500 0 0 1 12 9.500zM17.500 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg> <a class="js-ig" href="#agendar">Instagram</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="form-agendamento" novalidate data-reveal>
+          <div class="field">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required placeholder="Como posso te chamar?">
+            <span class="error" id="erro-nome" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="servico">Serviço desejado</label>
+            <select id="servico" name="servico" required>
+              <option value="">Selecione…</option>
+              <option>Manicure tradicional</option>
+              <option>Esmaltação em gel</option>
+              <option>Nail art</option>
+              <option>Spa das mãos</option>
+              <option>Pedicure</option>
+              <option>Outro / quero conversar</option>
+            </select>
+            <span class="error" id="erro-servico" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="data">Dia de preferência <small>(opcional)</small></label>
+            <div class="date-wrap">
+              <input id="data" name="data" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="dd/mm/aaaa" aria-describedby="erro-data">
+              <input id="data-picker" class="date-picker" type="date" tabindex="-1" aria-hidden="true">
+              <button class="date-btn" type="button" aria-label="Abrir calendário">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2V2zm12 8H5v10h14V10zM5 6v2h14V6H5zm2 6h3v2H7v-2zm5 0h3v2h-3v-2zm-5 4h3v2H7v-2z"/></svg>
+              </button>
+            </div>
+            <span class="error" id="erro-data" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="obs">Observações <small>(opcional)</small></label>
+            <textarea id="obs" name="obs" rows="3" placeholder="Cor, estilo, foto de referência…" aria-describedby="dica-obs"></textarea>
+            <span class="field-hint" id="dica-obs" role="status" aria-live="polite" hidden></span>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.300 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.500-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.4.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.700-.1 1.300z"/></svg>
+            Enviar pelo WhatsApp
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-light" href="#topo" aria-label="Voltar ao topo">
+          <img src="assets/logo.svg" alt="" width="44" height="44">
+          <span class="brand-text"><strong>Thaine</strong><small>nails</small></span>
+        </a>
+        <p class="footer-text">Unhas feitas com carinho, do seu jeito.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <h2 class="footer-title">Navegue</h2>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Contato</h2>
+        <ul>
+          <li><a class="js-wa" href="#agendar">WhatsApp</a></li>
+          <li><a class="js-ig" href="#agendar" target="_blank" rel="noopener">Instagram</a></li>
+          <li>Atendimento com hora marcada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="ano">2026</span> Thaine Nails. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botões flutuantes -->
+  <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Ativar modo escuro" title="Modo escuro">
+    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+  </button>
+  <a class="fab js-wa" href="#agendar" aria-label="Agendar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.300 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.500-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.4.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.700-.1 1.300z"/></svg>
+  </a>
+
+  <!-- GSAP (animações). Se a CDN falhar, o site continua funcionando sem animações. -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
